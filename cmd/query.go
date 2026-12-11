@@ -80,7 +80,7 @@ func runQuery(cmd *cobra.Command, args []string) error {
 		for innerIndex, id := range ids {
 			fmt.Printf("Result %d\n", (innerIndex + 1))
 			fmt.Printf("Document ID: %s\n", id)
-			fmt.Printf("Score: %f\n", 1 - results.Distances[index][innerIndex])
+			fmt.Printf("Score: %f\n", 1-results.Distances[index][innerIndex])
 			fmt.Printf("Source: %s\n", results.Metadatas[index][innerIndex]["source"])
 			fmt.Printf("Document: %s\n\n", results.Documents[index][innerIndex])
 		}

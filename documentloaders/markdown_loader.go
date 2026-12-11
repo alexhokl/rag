@@ -76,7 +76,7 @@ func (n *MarkdownDirectoryLoader) Load() ([]schema.Document, error) {
 			documents,
 			schema.Document{
 				PageContent: string(text),
-				Metadata: metadata,
+				Metadata:    metadata,
 			})
 	}
 

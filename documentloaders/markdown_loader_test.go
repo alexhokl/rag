@@ -45,8 +45,8 @@ func TestMarkdownDirectoryLoader_Load(t *testing.T) {
 			},
 		},
 		{
-			name:    "test3.md",
-			content: "# Test Document 3\nThis is test document 3.",
+			name:          "test3.md",
+			content:       "# Test Document 3\nThis is test document 3.",
 			baseSourceURL: "https://github.com",
 			expected: schema.Document{
 				PageContent: "# Test Document 3\nThis is test document 3.",
