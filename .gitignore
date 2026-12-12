@@ -22,3 +22,7 @@ go.work
 go.work.sum
 
 chroma_data
+
+# Test and benchmark artefacts (Taskfile)
+coverage.html
+benchmarks/
