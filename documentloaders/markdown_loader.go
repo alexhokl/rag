@@ -58,7 +58,7 @@ func (n *MarkdownDirectoryLoader) Load() ([]schema.Document, error) {
 
 	documents := make([]schema.Document, 0, len(filePaths))
 	for _, filePath := range filePaths {
-		text, err := os.ReadFile(filePath)
+		text, err := os.ReadFile(filepath.Clean(filePath))
 		if err != nil {
 			return nil, err
 		}
