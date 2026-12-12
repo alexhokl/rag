@@ -28,8 +28,8 @@ github.com/Microsoft/go-winio v0.6.1 h1:9/kr64B9VUZrLm5YYwbGtUJnMgqWVOdUAXu6Migc
 github.com/Microsoft/go-winio v0.6.1/go.mod h1:LRdKpFKfdobln8UmuiYcKPot9D2v6svN5+sAH+4kjUM=
 github.com/Microsoft/hcsshim v0.11.4 h1:68vKo2VN8DE9AdN4tnkWnmdhqdbpUFM8OF3Airm7fz8=
 github.com/Microsoft/hcsshim v0.11.4/go.mod h1:smjE4dvqPX9Zldna+t5FG3rnoHhaB7QYxPRqGcpAD9w=
-github.com/alexhokl/helper v0.0.102 h1:TtYc6Q2Ax6jglWX30mVwYI0Jng62rKuyfBekC+KRPLI=
-github.com/alexhokl/helper v0.0.102/go.mod h1:MQ4oZkjWvlL/pwwqmemgl6h3qqv43NsVdF171AUXAwg=
+github.com/alexhokl/helper v0.0.103 h1:IgJBYEM6Q+f0Lho1RpJbYKVsA4EI5SvbxbGuNMUEL8Q=
+github.com/alexhokl/helper v0.0.103/go.mod h1:MQ4oZkjWvlL/pwwqmemgl6h3qqv43NsVdF171AUXAwg=
 github.com/alexhokl/helper/ollamahelper v0.0.0 h1:U2IDfIHKaCc3esgZdB5OLbUnRRgNAylJzdkfWGgGH/o=
 github.com/alexhokl/helper/ollamahelper v0.0.0/go.mod h1:cG8d8UgsUM04sbWoNO3FDfTstlIFcS6hhM8B4PmPMiw=
 github.com/amikos-tech/chroma-go v0.1.4 h1:MQXFBuKHOuZtlLOF6fLRb1VdXKKWp6TwdWxm6v/RUII=
