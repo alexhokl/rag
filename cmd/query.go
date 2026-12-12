@@ -37,8 +37,8 @@ func init() {
 	flags.StringVarP(&queryOpts.question, "question", "q", "", "Query")
 	flags.Int32VarP(&queryOpts.resultCount, "result-count", "r", 5, "Number of results to return")
 
-	queryCmd.MarkFlagRequired("question")
-	queryCmd.MarkFlagRequired("database-name")
+	_ = queryCmd.MarkFlagRequired("question")
+	_ = queryCmd.MarkFlagRequired("database-name")
 }
 
 func runQuery(cmd *cobra.Command, args []string) error {

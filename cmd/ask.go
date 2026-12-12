@@ -47,9 +47,9 @@ func init() {
 	flags.StringVarP(&askOpts.modelName, "model", "m", "", "Name of the model")
 	flags.StringVarP(&askOpts.question, "question", "q", "", "Question to ask")
 
-	askCmd.MarkFlagRequired("model")
-	askCmd.MarkFlagRequired("question")
-	askCmd.MarkFlagRequired("database-name")
+	_ = askCmd.MarkFlagRequired("model")
+	_ = askCmd.MarkFlagRequired("question")
+	_ = askCmd.MarkFlagRequired("database-name")
 }
 
 func runAsk(cmd *cobra.Command, args []string) error {

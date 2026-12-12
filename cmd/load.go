@@ -47,7 +47,7 @@ func init() {
 	flags.StringVarP(&loadOpts.embeddingModelName, "embedding-model", "e", "nomic-embed-text", "Name of embedding model")
 	flags.StringVar(&loadOpts.baseSourceURL, "base-source-url", "", "Base source URL")
 
-	loadCmd.MarkFlagRequired("document-path")
+	_ = loadCmd.MarkFlagRequired("document-path")
 }
 
 func runLoad(cmd *cobra.Command, args []string) error {
