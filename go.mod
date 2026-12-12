@@ -3,7 +3,7 @@ module github.com/alexhokl/rag
 go 1.27.5
 
 require (
-	github.com/alexhokl/helper v0.0.95
+	github.com/alexhokl/helper v0.0.102
 	github.com/alexhokl/helper/ollamahelper v0.0.0
 	github.com/amikos-tech/chroma-go v0.1.4
 	github.com/spf13/cobra v1.9.1
@@ -41,7 +41,7 @@ require (
 	go.uber.org/atomic v1.9.0 // indirect
 	go.uber.org/multierr v1.9.0 // indirect
 	golang.org/x/exp v0.0.0-20250218142911-aa4b98e5adaa // indirect
-	golang.org/x/sys v0.45.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
 	gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
