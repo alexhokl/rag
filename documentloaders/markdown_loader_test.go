@@ -17,7 +17,7 @@ func TestMarkdownDirectoryLoader_Load(t *testing.T) {
 	// Create a temporary test directory
 	tempDir, err := os.MkdirTemp("", "markdown_test")
 	require.NoError(t, err)
-	defer os.RemoveAll(tempDir)
+	defer func() { _ = os.RemoveAll(tempDir) }()
 
 	// Create sample Markdown files in the temporary directory
 	testFiles := []struct {

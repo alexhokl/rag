@@ -99,13 +99,6 @@ func createMarkdownSplitter(chunkSize, chunkOverlap int) textsplitter.TextSplitt
 	)
 }
 
-func createTextSplitter(chunkSize, chunkOverlap int) textsplitter.TextSplitter {
-	return textsplitter.NewRecursiveCharacter(
-		textsplitter.WithChunkSize(chunkSize),
-		textsplitter.WithChunkOverlap(chunkOverlap),
-	)
-}
-
 func createDatabase(
 	ctx context.Context,
 	splitter textsplitter.TextSplitter,
